@@ -1,0 +1,4 @@
+tickers:
+  - SPY
+train_split: 0.8
+model: rf

@@ -1,0 +1,2 @@
+# renv lock placeholder
+# Use `renv::snapshot()` in R to generate a real lockfile

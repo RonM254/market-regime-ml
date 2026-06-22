@@ -1,0 +1,15 @@
+# R environment
+.RData
+.Rhistory
+.Rproj.user/
+
+# Data and Outputs (keep folders, ignore contents)
+data/raw/*
+data/processed/*
+outputs/figures/*
+outputs/models/*
+!*/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
